@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ring-archive-staging
+    runtime: docker
+    plan: free
+    autoDeployTrigger: 'off'
+    healthCheckPath: /healthz
+    envVars:
+      - key: RA_STAGING_PASSWORD
+        sync: false

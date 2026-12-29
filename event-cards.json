@@ -1,0 +1,2862 @@
+{
+ "titles": {
+  "wt": [
+   "WWE Women's Tag Team Championship"
+  ],
+  "wic": [
+   "WWE Women's Intercontinental Championship",
+   "wwe-womens-intercontinental"
+  ],
+  "ww": [
+   "Women's World Championship"
+  ],
+  "wwe": [
+   "Undisputed WWE Championship",
+   "wwe-champ"
+  ],
+  "ic": [
+   "WWE Intercontinental Championship",
+   "wwe-intercontinental"
+  ],
+  "us": [
+   "WWE United States Championship",
+   "wwe-united-states-championship"
+  ],
+  "wc": [
+   "WWE Women's Championship",
+   "wwe-wwe-women-s-championship"
+  ],
+  "wh": [
+   "World Heavyweight Championship",
+   "wwe-world-heavyweight-championship"
+  ],
+  "iw": [
+   "Interim WWE Women's Championship"
+  ],
+  "tag": [
+   "ROH World Tag Team Championship",
+   "roh-roh-world-tag-team-championship"
+  ],
+  "world": [
+   "ROH World Championship",
+   "roh-world"
+  ],
+  "tv": [
+   "ROH World Television Championship",
+   "roh-roh-world-television-championship"
+  ],
+  "six": [
+   "ROH World Six-Man Tag Team Championship",
+   "roh-roh-world-six-man-tag-team-championship"
+  ],
+  "rw": [
+   "ROH Women's World Championship",
+   "roh-roh-women-s-world-championship"
+  ],
+  "aj": [
+   "AJPW World Tag Team Championship"
+  ],
+  "pure": [
+   "ROH Pure Championship",
+   "roh-roh-pure-championship"
+  ],
+  "aaa": [
+   "AAA Mega Championship",
+   "aaa-aaa-mega-championship"
+  ],
+  "wp": [
+   "ROH Women's Pure Championship"
+  ],
+  "wtv": [
+   "ROH Women's World Television Championship"
+  ],
+  "woh": [
+   "Women of Honor World Championship"
+  ],
+  "national": [
+   "AEW National Championship"
+  ]
+ },
+ "profiles": [
+  "ACH",
+  "Alex Koslov",
+  "Allison Danger",
+  "BJ Whitmer",
+  "Beer City Bruiser",
+  "Bison Smith",
+  "Bobby Dempsey",
+  "Brian Milonas",
+  "Daizee Haze",
+  "Dan Maff",
+  "Flip Gordon",
+  "Grizzly Redwood",
+  "Jose Maximo",
+  "Katsuhiko Nakajima",
+  "Kazushi Miyamoto",
+  "Kelly Klein",
+  "Kosei Fujita",
+  "Matt Stryker",
+  "Michael Elgin",
+  "Miyu Amasaki",
+  "Necro Butcher",
+  "RD Evans",
+  "SHO",
+  "Sara Del Rey",
+  "Shane Hagadorn",
+  "Sumie Sakai",
+  "TK O'Ryan",
+  "Takeshi Morishima",
+  "Teddy Hart",
+  "Tom Lawlor",
+  "Tomoaki Honma",
+  "Trent Acid",
+  "Will Ferrara"
+ ],
+ "identity": {
+  "ACH": "ach",
+  "Alex Koslov": "alex-koslov",
+  "Allison Danger": "allison-danger",
+  "BJ Whitmer": "bj-whitmer",
+  "Beer City Bruiser": "beer-city-bruiser",
+  "Bison Smith": "bison-smith",
+  "Bobby Dempsey": "bobby-dempsey",
+  "Brian Milonas": "brian-milonas",
+  "Daizee Haze": "daizee-haze",
+  "Dan Maff": "dan-maff",
+  "Flip Gordon": "flip-gordon",
+  "Grizzly Redwood": "grizzly-redwood",
+  "Jose Maximo": "jose-maximo",
+  "Katsuhiko Nakajima": "katsuhiko-nakajima",
+  "Kazushi Miyamoto": "kazushi-miyamoto",
+  "Kelly Klein": "kelly-klein",
+  "Kosei Fujita": "kosei-fujita",
+  "Matt Stryker": "matt-stryker",
+  "Michael Elgin": "michael-elgin",
+  "Miyu Amasaki": "miyu-amasaki",
+  "Necro Butcher": "necro-butcher",
+  "RD Evans": "rd-evans",
+  "SHO": "sho",
+  "Sara Del Rey": "sara-del-rey",
+  "Shane Hagadorn": "shane-hagadorn",
+  "Sumie Sakai": "sumie-sakai",
+  "TK O'Ryan": "tk-o-ryan",
+  "Takeshi Morishima": "takeshi-morishima",
+  "Teddy Hart": "teddy-hart",
+  "Tom Lawlor": "tom-lawlor",
+  "Tomoaki Honma": "tomoaki-honma",
+  "Trent Acid": "trent-acid",
+  "Will Ferrara": "will-ferrara",
+  "Royce Keys": "powerhouse-hobbs",
+  "Chris Hero": "kassius-ohno",
+  "Hydro": "jay-lethal",
+  "Donovan Dijak": "dijak",
+  "Amazing Kong": "awesome-kong",
+  "Black Taurus": "the-beast-mortos",
+  "Nick Aldis": "magnus",
+  "Vinny Marseglia": "vincent",
+  "Harlem Bravado": "andre-chase",
+  "Chuckie T": "chuck-taylor",
+  "Beretta": "trent-beretta",
+  "AJ Lee": "aj-lee",
+  "AR Fox": "ar-fox",
+  "QT Marshall": "qt-marshall",
+  "LA Knight": "la-knight",
+  "Mansoor": "mansoor",
+  "Mace": null,
+  "AJ Styles": "aj-styles",
+  "AZM": "azm",
+  "Ace Austin": "ace-austin",
+  "Action Andretti": "action-andretti",
+  "Adam Cole": "adam-cole",
+  "Adam Page": "hangman-adam-page",
+  "Adam Priest": "adam-priest",
+  "Alex Payne": null,
+  "Alex Reynolds": "alex-reynolds",
+  "Alex Shelley": "alex-shelley",
+  "Alexa Bliss": "alexa-bliss",
+  "Andy Ridge": null,
+  "Angel Dust": null,
+  "Angelo Parker": "angelo-parker",
+  "Anthony Henry": "anthony-henry",
+  "Arashi": null,
+  "Ari Daivari": "ari-daivari",
+  "Ariya Daivari": "ariya-daivari",
+  "Athena": "athena",
+  "Austin Aries": "austin-aries",
+  "Austin Theory": "austin-theory",
+  "Bad Dude Tito": "bad-dude-tito",
+  "Bandido": "bandido",
+  "Baron Corbin": "baron-corbin",
+  "Bayley": "bayley",
+  "Becky Lynch": "becky-lynch",
+  "Beef": "beef",
+  "Bill Daly": null,
+  "Billie Starkz": "billie-starkz",
+  "Bishop Kaun": "bishop-kaun",
+  "Blake Christian": "blake-christian",
+  "Bob Evans": "bob-evans",
+  "Bobby Fish": "bobby-fish",
+  "Brandon Tate": "brandon-tate",
+  "Brent Albright": "brent-albright",
+  "Brent Tate": "brent-tate",
+  "Brian Cage": "brian-cage",
+  "Brie Bella": "brie-bella",
+  "Brock Lesnar": "brock-lesnar",
+  "Bryan Danielson": "bryan-danielson",
+  "Bryan Keith": "bryan-keith",
+  "Buff E": null,
+  "Bully Ray": "bully-ray",
+  "CM Punk": "cm-punk",
+  "Candela": null,
+  "Caprice Coleman": "caprice-coleman",
+  "Carlie Bravo": "carlie-bravo",
+  "Cash Wheeler": "cash-wheeler",
+  "Cedric Alexander": "cedric-alexander",
+  "Chad Gable": "chad-gable",
+  "Charlie Haas": "charlie-haas",
+  "Charlotte Flair": "charlotte-flair",
+  "Cheeseburger": "cheeseburger",
+  "Chelsea Green": "chelsea-green",
+  "Chris Jericho": "chris-jericho",
+  "Chris Sabin": "chris-sabin",
+  "Christopher Daniels": "christopher-daniels",
+  "Claudio Castagnoli": "claudio-castagnoli",
+  "Cody Rhodes": "cody-rhodes",
+  "Colt Cabana": "colt-cabana",
+  "Dalton Castle": "dalton-castle",
+  "Danhausen": "danhausen",
+  "Daniel Garcia": "daniel-garcia",
+  "Dante Martin": "dante-martin",
+  "Darius Martin": "darius-martin",
+  "Davey Richards": "davey-richards",
+  "Dax Harwood": "dax-harwood",
+  "Delirious": "delirious",
+  "Deonna Purrazzo": "deonna-purrazzo",
+  "Derek Dempsey": null,
+  "Dezmond Xavier": "dezmond-xavier",
+  "Dixie": null,
+  "Dominik Mysterio": "dominik-mysterio",
+  "Dragon Lee": "dragon-lee",
+  "Dralístico": "dralistico",
+  "Drew McIntyre": "drew-mcintyre",
+  "Dunn": null,
+  "Eddie Edwards": "eddie-edwards",
+  "Eddie Kingston": "eddie-kingston",
+  "El Clon": "el-clon",
+  "El Generico": "sami-zayn",
+  "El Hijo del Vikingo": "el-hijo-del-vikingo",
+  "El Phantasmo": "el-phantasmo",
+  "Eli Isom": "eli-isom",
+  "Emi Sakura": "emi-sakura",
+  "Erick Stevens": "erick-stevens",
+  "Ethan Page": "ethan-page",
+  "Evil Uno": "evil-uno",
+  "Fallon Henley": "fallon-henley",
+  "Finn Bálor": "finn-balor",
+  "Frankie Kazarian": "frankie-kazarian",
+  "Go Shiozaki": "go-shiozaki",
+  "Gunther": "gunther",
+  "HC Loc": "h-c-loc",
+  "Hanson": "hanson",
+  "Hechicero": "hechicero",
+  "Homicide": "homicide",
+  "Hyan": "hyan",
+  "IShowSpeed": "ishowspeed",
+  "IYO SKY": "iyo-sky",
+  "Izzy": null,
+  "JD Griffey": "jd-griffey",
+  "JD McDonagh": "jd-mcdonagh",
+  "Jack Cartwheel": "jack-cartwheel",
+  "Jack Evans": "jack-evans",
+  "Jacob Fatu": "jacob-fatu",
+  "Jacy Jayne": "jacy-jayne",
+  "Jade Cargill": "jade-cargill",
+  "Jak Calloway": null,
+  "James Drake": "james-drake",
+  "Jay Briscoe": "jay-briscoe",
+  "Jay Lethal": "jay-lethal",
+  "Jay White": "jay-white",
+  "Jazmin Allure": "jazmin-allure",
+  "Je'Von Evans": "je-von-evans",
+  "Jeff Cobb": "jeff-cobb",
+  "Jerry Lynn": "jerry-lynn",
+  "Jey Uso": "jey-uso",
+  "Jimmy Jacobs": "jimmy-jacobs",
+  "Jimmy Rave": "jimmy-rave",
+  "Jimmy Uso": "jimmy-uso",
+  "Joel Maximo": "joel-maximo",
+  "Joey Daddiego": null,
+  "John Silver": "john-silver",
+  "John Walters": "john-walters",
+  "Jon Moxley": "jon-moxley",
+  "Jonathan Gresham": "jonathan-gresham",
+  "Josh Daniels": null,
+  "Josh Woods": "josh-woods",
+  "Juice Robinson": "juice-robinson",
+  "Julia Hart": "julia-hart",
+  "Jushin Thunder Liger": "jushin-thunder-liger",
+  "Justin Credible": "justin-credible",
+  "KUSHIDA": "kushida",
+  "Karen Q": "karen-q",
+  "Kaz Hayashi": "kaz-hayashi",
+  "Keith Lee": "keith-lee",
+  "Kenny King": "kenny-king",
+  "Kenny Omega": "kenny-omega",
+  "Kensuke Sasaki": "kensuke-sasaki",
+  "Kevin Owens": "kevin-steen",
+  "Kevin Steen": "kevin-steen",
+  "Komander": "komander",
+  "Kyle Fletcher": "kyle-fletcher",
+  "Kyle O'Reilly": "kyle-o-reilly",
+  "Kyle O’Reilly": "kyle-o-reilly",
+  "Lainey Reid": "lainey-reid",
+  "Lancelot Bravado": null,
+  "Lash Legend": "lash-legend",
+  "Lee Johnson": "lee-johnson",
+  "Lee Moriarty": "lee-moriarty",
+  "Leila Grey": "leila-grey",
+  "Lio Rush": "lio-rush",
+  "Liv Morgan": "liv-morgan",
+  "Logan Paul": "logan-paul",
+  "Lyra Valkyria": "lyra-valkyria",
+  "Madison Rayne": "madison-rayne",
+  "Marcos": null,
+  "Marcus Mathers": "marcus-mathers",
+  "Marina Shafir": "marina-shafir",
+  "Mark Briscoe": "mark-briscoe",
+  "Mark Davis": "mark-davis",
+  "Marshall Von Erich": "marshall-von-erich",
+  "Marty Scurll": "marty-scurll",
+  "Matt Hardy": "matt-hardy",
+  "Matt Jackson": "matt-jackson",
+  "Matt Menard": "matt-menard",
+  "Matt Sells": "matt-sells",
+  "Matt Sydal": "matt-sydal",
+  "Matt Taven": "matt-taven",
+  "Mercedes Martinez": "mercedes-martinez",
+  "Mercedes Moné": "mercedes-mone",
+  "Mike Bennett": "mike-bennett",
+  "Mike Briscoe": null,
+  "Mikey Webb": null,
+  "Mina Shirakawa": "mina-shirakawa",
+  "Mitch Franklin": null,
+  "Moose": "moose",
+  "Myron Reed": "myron-reed",
+  "Máscara Dorada": "mascara-dorada",
+  "Místico": "mistico",
+  "Naomichi Marufuji": "naomichi-marufuji",
+  "Nia Jax": "nia-jax",
+  "Nick Gage": "nick-gage",
+  "Nick Jackson": "nick-jackson",
+  "Nigel McGuinness": "nigel-mcguinness",
+  "Nikki Bella": "nikki-bella",
+  "Nyla Rose": "nyla-rose",
+  "Oba Femi": "oba-femi",
+  "Oli Summers": null,
+  "Olympia": "olympia",
+  "Oman Tortuga": null,
+  "Paige": "paige",
+  "Pelle Primeau": null,
+  "Penta": "penta",
+  "Persephone": "persephone",
+  "Preston Vance": "preston-vance",
+  "Prince Nana": "prince-nana",
+  "Puma": null,
+  "Punishment Martinez": "punishment-martinez",
+  "Randy Orton": "randy-orton",
+  "Raymond Rowe": "raymond-rowe",
+  "Red Velvet": "red-velvet",
+  "Rey Mysterio": "rey-mysterio",
+  "Rhea Ripley": "rhea-ripley",
+  "Rhett Titus": "rhett-titus",
+  "Rhino": "rhino",
+  "Ricochet": "ricochet",
+  "Rocky Romero": "rocky-romero",
+  "Roderick Strong": "roderick-strong",
+  "Roman Reigns": "roman-reigns",
+  "Ross Von Erich": "ross-von-erich",
+  "Rusev": "rusev",
+  "Rush": "rush",
+  "Sami Zayn": "sami-zayn",
+  "Sammy Guevara": "sammy-guevara",
+  "Samoa Joe": "samoa-joe",
+  "Satoshi Kojima": "satoshi-kojima",
+  "Scorpio Sky": "scorpio-sky",
+  "Serena Deeb": "serena-deeb",
+  "Seth Rollins": "seth-rollins",
+  "Shane Haste": "shane-haste",
+  "Shane Taylor": "shane-taylor",
+  "Shawn Dean": "shawn-dean",
+  "Shelton Benjamin": "shelton-benjamin",
+  "Silas Young": "silas-young",
+  "Skadi": null,
+  "Skye Blue": "skye-blue",
+  "Slyk Wagner Brown": null,
+  "Smash Bradley": null,
+  "Soleil": null,
+  "Solo Sikoa": "solo-sikoa",
+  "Sonjay Dutt": "sonjay-dutt",
+  "Stephanie Vaquer": "stephanie-vaquer",
+  "Steve Corino": "steve-corino",
+  "Swerve Strickland": "swerve-strickland",
+  "T.Y. Shane": null,
+  "TJ Perkins": "t-j-perkins",
+  "TaDarius Thomas": null,
+  "Taya Valkyrie": "taya-valkyrie",
+  "The Beast Mortos": "the-beast-mortos",
+  "The Great Muta": "the-great-muta",
+  "Thekla": "thekla",
+  "Thunder Rosa": "thunder-rosa",
+  "Tiffany Stratton": "tiffany-stratton",
+  "Titán": "titan",
+  "Toa Liona": "toa-liona",
+  "Tommaso Ciampa": "tommaso-ciampa",
+  "Tommy Billington": "tommy-billington",
+  "Tommy Dreamer": "tommy-dreamer",
+  "Tony DeVito": "tony-devito",
+  "Tony Nese": "tony-nese",
+  "Trick Williams": "trick-williams",
+  "Trish Adora": "trish-adora",
+  "Truth Magnum": "truth-magnum",
+  "Turbo Floyd": "turbo-floyd",
+  "Tyler Black": "seth-rollins",
+  "Unidentified partner": null,
+  "VertVixen": "vertvixen",
+  "Wheeler Yuta": "wheeler-yuta",
+  "Will Ospreay": "will-ospreay",
+  "Willow Nightingale": "willow-nightingale",
+  "Xavier": "xavier",
+  "YOH": "yoh",
+  "Zachary Wentz": "zachary-wentz",
+  "Zack Gibson": "zack-gibson",
+  "Zack Sabre Jr.": "zack-sabre-jr",
+  "Zayda Steel": "zayda-steel"
+ },
+ "aliasSources": {
+  "Royce Keys": "https://www.on3.com/pro/news/powerhouse-hobbs-now-known-as-royce-keys-makes-wwe-debut-in-royal-rumble-match/",
+  "Chris Hero": "https://www.progresswrestling.com/kassius-ohno/",
+  "Hydro": "https://www.f4wonline.com/news/aew/roh-tag-team-issues-challenge-for-aew-collision/",
+  "Donovan Dijak": "https://www.wwe.com/superstars/dijak",
+  "Amazing Kong": "https://en.wikipedia.org/wiki/Awesome_Kong",
+  "Black Taurus": "https://www.cagesideseats.com/aew/2024/4/5/24122497/black-taurus-new-luchador-name-mask-roh",
+  "Nick Aldis": "https://www.onlineworldofwrestling.com/profile/magnus/",
+  "Vinny Marseglia": "https://en.wikipedia.org/wiki/Vinny_Marseglia",
+  "Harlem Bravado": "https://en.wikipedia.org/wiki/Andre_Chase",
+  "Chuckie T": "https://en.wikipedia.org/wiki/Chuck_Taylor_%28wrestler%29",
+  "Beretta": "https://en.wikipedia.org/wiki/Trent_Beretta"
+ },
+ "events": [
+  {
+   "id": "wrestlemania-2026",
+   "title": "WrestleMania 42",
+   "date": "2026-04-18",
+   "end": "2026-04-19",
+   "venue": "Allegiant Stadium",
+   "city": "Las Vegas, NV",
+   "sources": {
+    "WWE results": "https://www.wwe.com/article/full-wrestlemania-42-results",
+    "Event and match times": "https://en.wikipedia.org/wiki/WrestleMania_42"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Jey Uso & Jimmy Uso & LA Knight",
+      "Logan Paul & Austin Theory & IShowSpeed"
+     ],
+     "winner": 1,
+     "type": "Six-man tag",
+     "session": "1",
+     "finish": "Pinfall",
+     "time": "7:10",
+     "clip": "https://www.wwe.com/videos/the-usos-la-knight-vs-logan-paul-austin-theory-ishowspeed-wrestlemania-42-saturday",
+     "teams": [
+      "the-usos"
+     ]
+    },
+    {
+     "sides": [
+      "Drew McIntyre",
+      "Jacob Fatu"
+     ],
+     "winner": 2,
+     "type": "Unsanctioned",
+     "session": "1",
+     "finish": "Pinfall",
+     "time": "14:10",
+     "clip": "https://www.wwe.com/videos/jacob-fatu-vs-drew-mcintyre-unsanctioned-match-wrestlemania-42-saturday-highlights"
+    },
+    {
+     "sides": [
+      "Nia Jax & Lash Legend",
+      "Brie Bella & Paige",
+      "Alexa Bliss & Charlotte Flair",
+      "Bayley & Lyra Valkyria"
+     ],
+     "winner": 2,
+     "type": "Four-way tag",
+     "session": "1",
+     "finish": "Pinfall",
+     "belt": "wt",
+     "champion": 1,
+     "time": "8:35",
+     "clip": "https://www.wwe.com/videos/wwe-women-s-tag-team-championship-fatal-4-way-match-wrestlemania-42-saturday-highlights"
+    },
+    {
+     "sides": [
+      "AJ Lee",
+      "Becky Lynch"
+     ],
+     "winner": 2,
+     "session": "1",
+     "finish": "Pinfall",
+     "belt": "wic",
+     "champion": 1,
+     "time": "8:15",
+     "clip": "https://www.wwe.com/videos/aj-lee-vs-becky-lynch-women-s-intercontinental-title-match-wrestlemania-42-saturday"
+    },
+    {
+     "sides": [
+      "Gunther",
+      "Seth Rollins"
+     ],
+     "winner": 1,
+     "session": "1",
+     "finish": "Technical submission",
+     "time": "17:50",
+     "clip": "https://www.wwe.com/videos/seth-rollins-vs-gunther-wrestlemania-42-saturday-highlights"
+    },
+    {
+     "sides": [
+      "Stephanie Vaquer",
+      "Liv Morgan"
+     ],
+     "winner": 2,
+     "session": "1",
+     "finish": "Pinfall",
+     "belt": "ww",
+     "champion": 1,
+     "time": "6:50",
+     "clip": "https://www.wwe.com/videos/liv-morgan-vs-stephanie-vaquer-women-s-world-title-match-wrestlemania-42-saturday-highlights"
+    },
+    {
+     "sides": [
+      "Cody Rhodes",
+      "Randy Orton"
+     ],
+     "winner": 1,
+     "session": "1",
+     "finish": "Pinfall",
+     "belt": "wwe",
+     "champion": 1,
+     "time": "22:45",
+     "clip": "https://www.wwe.com/videos/cody-rhodes-vs-randy-orton-undisputed-wwe-championship-match-wrestlemania-42-saturday",
+     "photo": [
+      "https://www.wwe.com/f/styles/gallery_img_l/public/2026/04/273_WM42_04182026RF_24305.jpg",
+      "https://www.wwe.com/shows/wrestlemania/saturday-2026/rhodes-vs-orton-wrestlemania-saturday-2026"
+     ]
+    },
+    {
+     "sides": [
+      "Brock Lesnar",
+      "Oba Femi"
+     ],
+     "winner": 2,
+     "session": "2",
+     "finish": "Pinfall",
+     "time": "4:45",
+     "videoId": "ra435-wwe-oba-lesnar-wm42",
+     "clip": "https://www.wwe.com/videos/oba-femi-vs-brock-lesnar-wrestlemania-42-sunday-highlights"
+    },
+    {
+     "sides": [
+      "Penta",
+      "Dragon Lee",
+      "Je'Von Evans",
+      "JD McDonagh",
+      "Rey Mysterio",
+      "Rusev"
+     ],
+     "winner": 1,
+     "type": "Six-man ladder match",
+     "session": "2",
+     "finish": "Belt retrieval",
+     "belt": "ic",
+     "champion": 1,
+     "time": "15:10",
+     "clip": "https://www.wwe.com/videos/intercontinental-championship-ladder-match-wrestlemania-42-sunday-highlights"
+    },
+    {
+     "sides": [
+      "Sami Zayn",
+      "Trick Williams"
+     ],
+     "winner": 2,
+     "session": "2",
+     "finish": "Pinfall",
+     "belt": "us",
+     "champion": 1,
+     "time": "7:05",
+     "clip": "https://www.wwe.com/videos/sami-zayn-vs-trick-williams-united-states-championship-match-wrestlemania-42-sunday",
+     "photo": [
+      "https://www.wwe.com/f/styles/og_image/public/2026/04/098_WM42_04192026RF_26083.jpg",
+      "https://www.wwe.com/shows/wrestlemania/sunday-2026/zayn-vs-williams-wrestlemania-sunday-2026"
+     ]
+    },
+    {
+     "sides": [
+      "Dominik Mysterio",
+      "Finn Bálor"
+     ],
+     "winner": 2,
+     "type": "Street fight",
+     "session": "2",
+     "finish": "Pinfall",
+     "time": "10:25",
+     "clip": "https://www.wwe.com/videos/the-demon-finn-b-lor-vs-dominik-mysterio-street-fight-wrestlemania-42-sunday-highlights"
+    },
+    {
+     "sides": [
+      "Jade Cargill",
+      "Rhea Ripley"
+     ],
+     "winner": 2,
+     "session": "2",
+     "finish": "Pinfall",
+     "belt": "wc",
+     "champion": 1,
+     "time": "10:10",
+     "clip": "https://www.wwe.com/videos/jade-cargill-vs-rhea-ripley-wwe-women-s-championship-match-wrestlemania-42-sunday-highlights",
+     "photo": [
+      "https://www.wwe.com/f/styles/gallery_img_l/public/2026/04/168_WM42_04192026AT_43794.jpg",
+      "https://www.wwe.com/shows/wrestlemania/sunday-2026/cargill-vs-ripley-wrestlemania-sunday-2026"
+     ]
+    },
+    {
+     "sides": [
+      "CM Punk",
+      "Roman Reigns"
+     ],
+     "winner": 2,
+     "session": "2",
+     "finish": "Pinfall",
+     "belt": "wh",
+     "champion": 1,
+     "time": "33:55",
+     "clip": "https://www.wwe.com/videos/cm-punk-vs-roman-reigns-world-heavyweight-championship-match-wrestlemania-42-sunday",
+     "photo": [
+      "https://www.wwe.com/f/styles/gallery_img_l/public/2026/04/220_WM42_04192026CN_29674.jpg",
+      "https://www.wwe.com/shows/wrestlemania/sunday-2026/punk-vs-reigns-wrestlemania-sunday-2026"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "summerslam-2026",
+   "title": "SummerSlam 2026",
+   "date": "2026-08-01",
+   "end": "2026-08-02",
+   "venue": "U.S. Bank Stadium",
+   "city": "Minneapolis, MN",
+   "sources": {
+    "WWE results": "https://www.wwe.com/shows/summerslam/full-summerslam-results",
+    "Event and match times": "https://en.wikipedia.org/wiki/SummerSlam_%282026%29"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Liv Morgan",
+      "IYO SKY"
+     ],
+     "winner": 1,
+     "session": "1",
+     "finish": "Pinfall",
+     "belt": "ww",
+     "champion": 1,
+     "time": "13:35",
+     "clip": "https://www.wwe.com/videos/liv-morgan-vs-iyo-sky-women-s-world-title-match-summerslam-2026-highlights",
+     "photo": [
+      "https://www.wwe.com/f/styles/gallery_img_l/public/2026/08/008_SSN1_0801026GD_68091.jpg",
+      "https://www.wwe.com/shows/summerslam/2026/morgan-vs-sky-summerslam-2026"
+     ]
+    },
+    {
+     "sides": [
+      "Jacob Fatu & Jey Uso & Jimmy Uso",
+      "LA Knight & Solo Sikoa & Royce Keys"
+     ],
+     "winner": 2,
+     "type": "Six-man tag",
+     "session": "1",
+     "finish": "Pinfall",
+     "time": "11:00",
+     "clip": "https://www.wwe.com/videos/la-knight-solo-sikoa-royce-keys-vs-jacob-fatu-the-usos-summerslam-2026-highlights",
+     "teams": [
+      "the-bloodline"
+     ]
+    },
+    {
+     "sides": [
+      "Gunther",
+      "Nick Aldis"
+     ],
+     "winner": 1,
+     "session": "1",
+     "finish": "Submission",
+     "time": "11:40",
+     "clip": "https://www.wwe.com/videos/nick-aldis-vs-gunther-summerslam-2026-highlights"
+    },
+    {
+     "sides": [
+      "Brie Bella & Nikki Bella & Paige",
+      "Jacy Jayne & Fallon Henley & Lainey Reid"
+     ],
+     "winner": 2,
+     "type": "Six-woman tag",
+     "session": "1",
+     "finish": "Pinfall",
+     "time": "7:30",
+     "clip": "https://www.wwe.com/videos/paige-the-bella-twins-vs-fatal-influence-summerslam-2026-highlights"
+    },
+    {
+     "sides": [
+      "CM Punk",
+      "Cody Rhodes"
+     ],
+     "winner": 1,
+     "session": "1",
+     "finish": "Pinfall",
+     "belt": "wwe",
+     "champion": 1,
+     "time": "30:10",
+     "clip": "https://www.wwe.com/videos/cm-punk-vs-cody-rhodes-undisputed-wwe-title-match-summerslam-2026-highlights",
+     "photo": [
+      "https://www.wwe.com/f/styles/og_image/public/2026/08/133_SSN1_0801026GD_62300.jpg",
+      "https://www.wwe.com/shows/summerslam/2026/punk-vs-cody-summerslam-2026"
+     ]
+    },
+    {
+     "sides": [
+      "Brock Lesnar",
+      "Oba Femi"
+     ],
+     "winner": 2,
+     "type": "Hell in a Cell",
+     "session": "1",
+     "finish": "Pinfall",
+     "time": "11:40",
+     "clip": "https://www.wwe.com/videos/oba-femi-vs-brock-lesnar-hell-in-a-cell-match-summerslam-2026-highlights",
+     "photo": [
+      "https://www.wwe.com/f/styles/gallery_img_l/public/2026/08/164_SSN1_0801026GD_63967.jpg",
+      "https://www.wwe.com/shows/summerslam/2026/femi-vs-lesnar-summerslam-2026"
+     ]
+    },
+    {
+     "sides": [
+      "Finn Bálor",
+      "Gunther",
+      "Kevin Owens",
+      "Sami Zayn"
+     ],
+     "winner": 3,
+     "type": "Four-way • WWE title opportunity",
+     "session": "2",
+     "finish": "Pinfall",
+     "time": "8:30",
+     "clip": "https://www.wwe.com/videos/kevin-owens-vs-gunther-vs-finn-b-lor-vs-sami-zayn-summerslam-2026-highlights"
+    },
+    {
+     "sides": [
+      "Trick Williams",
+      "Baron Corbin"
+     ],
+     "winner": 2,
+     "session": "2",
+     "finish": "Pinfall",
+     "belt": "us",
+     "champion": 1,
+     "time": "9:05",
+     "clip": "https://www.wwe.com/videos/trick-williams-vs-baron-corbin-united-states-title-match-summerslam-2026-highlights"
+    },
+    {
+     "sides": [
+      "Charlotte Flair",
+      "Chelsea Green",
+      "Jade Cargill",
+      "Lash Legend",
+      "Tiffany Stratton"
+     ],
+     "winner": 2,
+     "type": "Five-way ladder match",
+     "session": "2",
+     "finish": "Belt retrieval",
+     "belt": "iw",
+     "champion": 0,
+     "time": "13:05",
+     "clip": "https://www.wwe.com/videos/interim-wwe-women-s-title-ladder-match-summerslam-2026-highlights"
+    },
+    {
+     "sides": [
+      "Danhausen",
+      "Dominik Mysterio"
+     ],
+     "winner": 1,
+     "type": "Human Monies on a Pole",
+     "session": "2",
+     "finish": "Prize retrieval",
+     "time": "6:50",
+     "clip": "https://www.wwe.com/videos/danhausen-vs-dominik-mysterio-human-monies-on-a-pole-match-summerslam-2026-highlights"
+    },
+    {
+     "sides": [
+      "Penta",
+      "Chad Gable"
+     ],
+     "winner": 2,
+     "session": "2",
+     "finish": "Submission",
+     "belt": "ic",
+     "champion": 1,
+     "time": "11:10",
+     "clip": "https://www.wwe.com/videos/penta-vs-chad-gable-intercontinental-title-match-summerslam-2026-highlights"
+    },
+    {
+     "sides": [
+      "Roman Reigns",
+      "Seth Rollins"
+     ],
+     "winner": 1,
+     "session": "2",
+     "finish": "Pinfall",
+     "belt": "wh",
+     "champion": 1,
+     "time": "33:25",
+     "clip": "https://www.wwe.com/videos/roman-reigns-vs-seth-rollins-world-heavyweight-title-match-summerslam-2026-highlights",
+     "photo": [
+      "https://www.wwe.com/f/styles/gallery_img_l/public/2026/08/186_SSN2_0802026GD_60793.jpg",
+      "https://www.wwe.com/shows/summerslam/2026/reigns-vs-rollins-summerslam-2026"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2002",
+   "title": "Final Battle 2002",
+   "date": "2002-12-28",
+   "venue": "Murphy Recreation Center",
+   "city": "Philadelphia, PA",
+   "sources": {
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2002",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_2002"
+   },
+   "rows": []
+  },
+  {
+   "id": "final-battle-2003",
+   "title": "Final Battle 2003",
+   "date": "2003-12-27",
+   "venue": "Pennsylvania National Guard Armory",
+   "city": "Philadelphia, PA",
+   "sources": {
+    "The History of WWE": "https://thehistoryofwwe.com/ring-of-honor-results-2003/",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2003",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_2003"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Allison Danger",
+      "Sumie Sakai"
+     ],
+     "winner": 2,
+     "session": "pre"
+    },
+    {
+     "sides": [
+      "Josh Daniels",
+      "Puma"
+     ],
+     "winner": 1,
+     "session": "pre"
+    },
+    {
+     "sides": [
+      "Buff E & Mace",
+      "Dunn & Marcos"
+     ],
+     "winner": "No contest",
+     "session": "pre"
+    },
+    {
+     "sides": [
+      "CM Punk",
+      "Mace"
+     ],
+     "winner": 1,
+     "session": "pre"
+    },
+    {
+     "sides": [
+      "HC Loc & Tony DeVito & Justin Credible",
+      "Dixie & Izzy & Angel Dust"
+     ],
+     "winner": "No contest",
+     "type": "Six-man tag",
+     "session": "pre"
+    },
+    {
+     "sides": [
+      "Hydro",
+      "Nick Gage",
+      "Oman Tortuga",
+      "Slyk Wagner Brown"
+     ],
+     "winner": 1,
+     "type": "Four Corner Survival",
+     "session": "pre"
+    },
+    {
+     "sides": [
+      "Sonjay Dutt",
+      "Trent Acid"
+     ],
+     "winner": 2,
+     "session": "pre"
+    },
+    {
+     "sides": [
+      "Jay Briscoe & Mark Briscoe",
+      "Joel Maximo & Jose Maximo"
+     ],
+     "winner": 1,
+     "session": "pre",
+     "belt": "tag",
+     "champion": 1,
+     "teams": [
+      "the-briscoe-brothers"
+     ]
+    },
+    {
+     "sides": [
+      "Jay Briscoe",
+      "Bryan Danielson"
+     ],
+     "winner": 2,
+     "finish": "Submission",
+     "existing": "#/match/final-battle-2003/m-4dlxcx-s8ckrt-0"
+    },
+    {
+     "sides": [
+      "John Walters",
+      "Xavier"
+     ],
+     "winner": 1,
+     "type": "Fight Without Honor",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "BJ Whitmer",
+      "Matt Stryker"
+     ],
+     "winner": 2,
+     "type": "Field of Honor final",
+     "finish": "Submission"
+    },
+    {
+     "sides": [
+      "Samoa Joe",
+      "Mark Briscoe"
+     ],
+     "winner": 1,
+     "finish": "Submission",
+     "belt": "world",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "CM Punk & Colt Cabana",
+      "Kazushi Miyamoto & Tomoaki Honma"
+     ],
+     "winner": 1,
+     "type": "ROH vs. AJPW • Tag team",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "AJ Styles",
+      "Kaz Hayashi"
+     ],
+     "winner": 1,
+     "type": "ROH vs. AJPW • Singles",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Homicide",
+      "Satoshi Kojima"
+     ],
+     "winner": 2,
+     "type": "ROH vs. AJPW • Singles"
+    },
+    {
+     "sides": [
+      "Arashi & The Great Muta",
+      "Christopher Daniels & Dan Maff"
+     ],
+     "winner": 1,
+     "type": "ROH vs. AJPW • Tag team",
+     "belt": "aj",
+     "champion": 1
+    }
+   ],
+   "note": "The convention bouts are listed separately from the evening card. Two no contests appear in the event listings but are absent from the History of WWE recap."
+  },
+  {
+   "id": "final-battle-2004",
+   "title": "Final Battle 2004",
+   "date": "2004-12-26",
+   "venue": "Pennsylvania National Guard Armory",
+   "city": "Philadelphia, PA",
+   "sources": {
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2004",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_2004"
+   },
+   "rows": []
+  },
+  {
+   "id": "final-battle-2005",
+   "title": "Final Battle 2005",
+   "date": "2005-12-17",
+   "venue": "Inman Sports Club",
+   "city": "Edison, NJ",
+   "sources": {
+    "PWTorch ringside report": "https://www.pwtorch.com/artman2/publish/Arena_Reports_10/article_15623.shtml",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2005",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_2005"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Mitch Franklin & Smash Bradley",
+      "Bobby Dempsey & Derek Dempsey"
+     ],
+     "winner": 1,
+     "session": "dark",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Pelle Primeau",
+      "Shane Hagadorn"
+     ],
+     "winner": 1,
+     "session": "dark",
+     "finish": "Submission"
+    }
+   ],
+   "note": "The two dark matches are listed separately. An apparent repeat of a 2004 tag match in one 2005 listing has been excluded."
+  },
+  {
+   "id": "final-battle-2006",
+   "title": "Final Battle 2006",
+   "date": "2006-12-23",
+   "venue": "Manhattan Center",
+   "city": "New York, NY",
+   "sources": {
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2006",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_2006"
+   },
+   "rows": []
+  },
+  {
+   "id": "final-battle-2007",
+   "title": "Final Battle 2007",
+   "date": "2007-12-30",
+   "venue": "Manhattan Center",
+   "city": "New York, NY",
+   "sources": {
+    "Cagematch card": "https://www.cagematch.net/?id=1&nr=15941",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2007",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_2007"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Bobby Dempsey",
+      "Mitch Franklin"
+     ],
+     "winner": 1,
+     "session": "dark"
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2008",
+   "title": "Final Battle 2008",
+   "date": "2008-12-27",
+   "venue": "Hammerstein Ballroom",
+   "city": "New York, NY",
+   "sources": {
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2008",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_2008"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Kenny Omega",
+      "Claudio Castagnoli"
+     ],
+     "winner": 1,
+     "existing": "#/match/final-battle-2008/m-1iocc5x-1oxit5-0"
+    },
+    {
+     "sides": [
+      "Chris Hero",
+      "Jerry Lynn",
+      "Necro Butcher",
+      "Rhett Titus"
+     ],
+     "winner": 2,
+     "type": "Four Corner Survival"
+    },
+    {
+     "sides": [
+      "Kevin Steen & El Generico",
+      "Delirious & Jimmy Jacobs"
+     ],
+     "winner": 1,
+     "belt": "tag",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Brent Albright & Erick Stevens & Roderick Strong",
+      "Davey Richards & Eddie Edwards & Go Shiozaki"
+     ],
+     "winner": 1,
+     "type": "Six-man street fight"
+    },
+    {
+     "sides": [
+      "Jay Briscoe & Mark Briscoe",
+      "Katsuhiko Nakajima & Kensuke Sasaki"
+     ],
+     "winner": 1,
+     "teams": [
+      "the-briscoe-brothers"
+     ]
+    },
+    {
+     "sides": [
+      "Austin Aries",
+      "Tyler Black"
+     ],
+     "winner": 1,
+     "type": "ROH World title opportunity"
+    },
+    {
+     "sides": [
+      "Nigel McGuinness",
+      "Naomichi Marufuji"
+     ],
+     "winner": 1,
+     "belt": "world",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Bryan Danielson",
+      "Takeshi Morishima"
+     ],
+     "winner": 1,
+     "type": "Fight Without Honor"
+    }
+   ],
+   "note": "The singles match between Omega and Castagnoli opens the main card. The promotion’s original recording is linked on the match page."
+  },
+  {
+   "id": "final-battle-2009",
+   "title": "Final Battle 2009",
+   "date": "2009-12-19",
+   "venue": "Manhattan Center",
+   "city": "New York, NY",
+   "sources": {
+    "Pro Wrestling History": "https://www.prowrestlinghistory.com/supercards/usa/misc/roh/final.html",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2009",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_2009"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Alex Payne",
+      "Andy Ridge"
+     ],
+     "winner": 2,
+     "session": "dark"
+    },
+    {
+     "sides": [
+      "Claudio Castagnoli",
+      "Colt Cabana",
+      "Kenny Omega",
+      "Rhett Titus"
+     ],
+     "winner": 1,
+     "type": "Four Corner Survival"
+    },
+    {
+     "sides": [
+      "Bison Smith & Erick Stevens",
+      "Bobby Dempsey & Delirious"
+     ],
+     "winner": 1
+    },
+    {
+     "sides": [
+      "Chris Hero",
+      "Eddie Kingston"
+     ],
+     "winner": 2,
+     "type": "Fight Without Honor",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Kevin Steen & El Generico",
+      "Matt Jackson & Nick Jackson"
+     ],
+     "winner": 2,
+     "finish": "Pinfall",
+     "teams": [
+      "the-young-bucks"
+     ]
+    },
+    {
+     "sides": [
+      "Kenny King",
+      "Roderick Strong"
+     ],
+     "winner": 1,
+     "type": "Pick 6 challenge",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Alex Koslov",
+      "Rocky Romero"
+     ],
+     "winner": 2,
+     "finish": "Submission"
+    },
+    {
+     "sides": [
+      "Davey Richards & Eddie Edwards",
+      "Jay Briscoe & Mark Briscoe"
+     ],
+     "winner": 2,
+     "finish": "Pinfall",
+     "belt": "tag",
+     "champion": 1,
+     "teams": [
+      "the-briscoe-brothers"
+     ]
+    },
+    {
+     "sides": [
+      "Jack Evans",
+      "Teddy Hart"
+     ],
+     "winner": 1,
+     "type": "Unsanctioned",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Austin Aries",
+      "Tyler Black"
+     ],
+     "winner": "Time-limit draw",
+     "finish": "Time limit",
+     "belt": "world",
+     "champion": 1,
+     "time": "60:00"
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2010",
+   "title": "Final Battle 2010",
+   "date": "2010-12-18",
+   "venue": "Manhattan Center",
+   "city": "New York, NY",
+   "sources": {
+    "Pro Wrestling History": "https://www.prowrestlinghistory.com/supercards/usa/misc/roh/final.html",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2010",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_2010"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Adam Cole & Kyle O'Reilly",
+      "Kenny King & Rhett Titus"
+     ],
+     "winner": 2,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Colt Cabana",
+      "TJ Perkins"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Sara Del Rey & Serena Deeb",
+      "Amazing Kong & Daizee Haze"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Eddie Edwards",
+      "Sonjay Dutt"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Christopher Daniels",
+      "Homicide"
+     ],
+     "winner": 2,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Jay Briscoe & Mark Briscoe & Mike Briscoe",
+      "Chris Hero & Claudio Castagnoli & Shane Hagadorn"
+     ],
+     "winner": 1,
+     "type": "Six-man tag",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Roderick Strong",
+      "Davey Richards"
+     ],
+     "winner": 1,
+     "finish": "Referee stoppage",
+     "belt": "world",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "El Generico",
+      "Kevin Steen"
+     ],
+     "winner": 1,
+     "type": "Mask vs. career • Fight Without Honor",
+     "finish": "Pinfall"
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2011",
+   "title": "Final Battle 2011",
+   "date": "2011-12-23",
+   "venue": "Hammerstein Ballroom",
+   "city": "New York, NY",
+   "sources": {
+    "Pro Wrestling History": "https://www.prowrestlinghistory.com/supercards/usa/misc/roh/final.html",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2011",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_2011"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Michael Elgin",
+      "TJ Perkins"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Jimmy Rave",
+      "Tommaso Ciampa"
+     ],
+     "winner": 2,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Jay Lethal",
+      "El Generico",
+      "Mike Bennett"
+     ],
+     "winner": 1,
+     "type": "Three-way elimination",
+     "finish": "Pinfall",
+     "belt": "tv",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Kevin Steen",
+      "Steve Corino"
+     ],
+     "winner": 1,
+     "type": "No disqualification • Jimmy Jacobs referees",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Harlem Bravado & Lancelot Bravado",
+      "Caprice Coleman & Cedric Alexander",
+      "Adam Cole & Kyle O'Reilly",
+      "Matt Jackson & Nick Jackson",
+      "Rhett Titus & Kenny King"
+     ],
+     "winner": 4,
+     "type": "Tag team gauntlet • ROH tag title opportunity",
+     "teams": [
+      "the-young-bucks"
+     ]
+    },
+    {
+     "sides": [
+      "Chris Hero",
+      "Roderick Strong"
+     ],
+     "winner": 2,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Charlie Haas & Shelton Benjamin",
+      "Jay Briscoe & Mark Briscoe"
+     ],
+     "winner": 2,
+     "finish": "Pinfall",
+     "belt": "tag",
+     "champion": 1,
+     "teams": [
+      "the-briscoe-brothers"
+     ]
+    },
+    {
+     "sides": [
+      "Davey Richards",
+      "Eddie Edwards"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "belt": "world",
+     "champion": 1
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2012",
+   "title": "Final Battle 2012",
+   "date": "2012-12-16",
+   "venue": "Hammerstein Ballroom",
+   "city": "New York, NY",
+   "sources": {
+    "Pro Wrestling History": "https://www.prowrestlinghistory.com/supercards/usa/misc/roh/final.html",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2012-doomsday",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_2012"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Grizzly Redwood",
+      "QT Marshall"
+     ],
+     "winner": 1,
+     "session": "dark",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Michael Elgin",
+      "Roderick Strong"
+     ],
+     "winner": 2,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Jay Lethal",
+      "Rhino"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Prince Nana",
+      "RD Evans"
+     ],
+     "winner": 2,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Charlie Haas & Shelton Benjamin",
+      "Rhett Titus & BJ Whitmer"
+     ],
+     "winner": 1,
+     "type": "New York City street fight",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Jerry Lynn",
+      "Mike Bennett"
+     ],
+     "winner": 2,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Davey Richards & Eddie Edwards",
+      "Bobby Fish & Kyle O'Reilly"
+     ],
+     "winner": 1
+    },
+    {
+     "sides": [
+      "Adam Cole",
+      "Matt Hardy"
+     ],
+     "winner": 2,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Jimmy Jacobs & Steve Corino",
+      "Caprice Coleman & Cedric Alexander",
+      "Jay Briscoe & Mark Briscoe"
+     ],
+     "winner": 3,
+     "type": "Three-way tag",
+     "finish": "Pinfall",
+     "belt": "tag",
+     "champion": 1,
+     "teams": [
+      "the-briscoe-brothers"
+     ]
+    },
+    {
+     "sides": [
+      "Kevin Steen",
+      "El Generico"
+     ],
+     "winner": 1,
+     "type": "Ladder War IV",
+     "finish": "Belt retrieval",
+     "belt": "world",
+     "champion": 1,
+     "existing": "#/match/final-battle-2012/m-6wu0oa-1yt29ua-0"
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2013",
+   "title": "Final Battle 2013",
+   "date": "2013-12-14",
+   "venue": "Hammerstein Ballroom",
+   "city": "New York, NY",
+   "sources": {
+    "Cagematch card": "https://www.cagematch.net/en/?id=1&nr=101186",
+    "Pro Wrestling History": "https://www.prowrestlinghistory.com/supercards/usa/misc/roh/final.html",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2013",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_2013"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Bob Evans & Cheeseburger",
+      "Bill Daly & Will Ferrara"
+     ],
+     "winner": 1,
+     "session": "dark"
+    },
+    {
+     "sides": [
+      "Adam Page",
+      "Matt Hardy"
+     ],
+     "winner": 2,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Mark Briscoe",
+      "Silas Young"
+     ],
+     "winner": 2,
+     "type": "Strap match"
+    },
+    {
+     "sides": [
+      "Matt Jackson & Nick Jackson",
+      "ACH & TaDarius Thomas"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "teams": [
+      "the-young-bucks"
+     ]
+    },
+    {
+     "sides": [
+      "Kevin Steen",
+      "Mike Bennett"
+     ],
+     "winner": 1,
+     "type": "Stretcher match"
+    },
+    {
+     "sides": [
+      "Bobby Fish & Kyle O'Reilly",
+      "Eddie Kingston & Homicide"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "belt": "tag",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Matt Taven",
+      "Tommaso Ciampa"
+     ],
+     "winner": 2,
+     "finish": "Submission",
+     "belt": "tv",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "BJ Whitmer & Eddie Edwards",
+      "Jay Lethal & Roderick Strong"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Adam Cole",
+      "Michael Elgin",
+      "Jay Briscoe"
+     ],
+     "winner": 1,
+     "type": "Three-way",
+     "finish": "Pinfall",
+     "belt": "world",
+     "champion": 1
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2014",
+   "title": "Final Battle 2014",
+   "date": "2014-12-07",
+   "venue": "Terminal 5",
+   "city": "New York, NY",
+   "sources": {
+    "Pro Wrestling History": "https://www.prowrestlinghistory.com/supercards/usa/misc/roh/final.html",
+    "Online World of Wrestling": "https://www.onlineworldofwrestling.com/profile/mikey-webb/",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2014",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_2014"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Bob Evans & Cheeseburger",
+      "BJ Whitmer & Mikey Webb"
+     ],
+     "winner": 1,
+     "session": "dark"
+    },
+    {
+     "sides": [
+      "Caprice Coleman",
+      "Hanson",
+      "Jimmy Jacobs",
+      "Mark Briscoe"
+     ],
+     "winner": 2,
+     "type": "Four Corner Survival",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Adam Page",
+      "Roderick Strong"
+     ],
+     "winner": 2,
+     "finish": "Referee stoppage"
+    },
+    {
+     "sides": [
+      "Michael Elgin",
+      "Tommaso Ciampa"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "ACH & Matt Jackson & Nick Jackson",
+      "Cedric Alexander & Christopher Daniels & Frankie Kazarian"
+     ],
+     "winner": 1,
+     "type": "Six-man tag",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Moose",
+      "RD Evans"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Jay Lethal",
+      "Matt Sydal"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "belt": "tv",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Bobby Fish & Kyle O'Reilly",
+      "Alex Shelley & KUSHIDA"
+     ],
+     "winner": 1,
+     "finish": "Submission",
+     "belt": "tag",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Jay Briscoe",
+      "Adam Cole"
+     ],
+     "winner": 1,
+     "type": "Fight Without Honor",
+     "finish": "Pinfall",
+     "belt": "world",
+     "champion": 1
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2015",
+   "title": "Final Battle 2015",
+   "date": "2015-12-18",
+   "venue": "2300 Arena",
+   "city": "Philadelphia, PA",
+   "sources": {
+    "Pro Wrestling History": "https://www.prowrestlinghistory.com/supercards/usa/misc/roh/final.html",
+    "TrillerTV card": "https://www.trillertv.com/watch/roh-final-battle-2015/dc26c5955ee2d16c8b65f5176c34f22e/",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2015",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_%282015%29"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Donovan Dijak & Joey Daddiego",
+      "Matt Sells & Unidentified partner"
+     ],
+     "winner": 1,
+     "type": "Tag team",
+     "session": "dark",
+     "note": "TrillerTV identifies Matt Sells. His partner is unconfirmed."
+    },
+    {
+     "sides": [
+      "Bob Evans",
+      "Cheeseburger"
+     ],
+     "winner": 2,
+     "session": "pre"
+    },
+    {
+     "sides": [
+      "Jay Briscoe & Mark Briscoe",
+      "Kenny King & Rhett Titus",
+      "Matt Jackson & Nick Jackson"
+     ],
+     "winner": 2,
+     "type": "Three-way tag • ROH tag title opportunity",
+     "finish": "Pinfall",
+     "teams": [
+      "the-briscoe-brothers",
+      "the-young-bucks"
+     ]
+    },
+    {
+     "sides": [
+      "Dalton Castle",
+      "Silas Young"
+     ],
+     "winner": 2,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Michael Elgin",
+      "Moose"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Adam Cole",
+      "Kyle O'Reilly"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "ACH & Alex Shelley & Matt Sydal",
+      "Chris Sabin & Christopher Daniels & Frankie Kazarian"
+     ],
+     "winner": 1,
+     "type": "Six-man tag",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Roderick Strong",
+      "Bobby Fish"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "belt": "tv",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Matt Taven & Mike Bennett",
+      "Hanson & Raymond Rowe"
+     ],
+     "winner": 2,
+     "finish": "Pinfall",
+     "belt": "tag",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Jay Lethal",
+      "AJ Styles"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "belt": "world",
+     "champion": 1
+    }
+   ],
+   "note": "TrillerTV names Matt Sells in the dark match. His partner is unidentified. The next day’s television tapings are separate."
+  },
+  {
+   "id": "final-battle-2016",
+   "title": "Final Battle 2016",
+   "date": "2016-12-02",
+   "venue": "Hammerstein Ballroom",
+   "city": "New York, NY",
+   "sources": {
+    "Pro Wrestling History": "https://www.prowrestlinghistory.com/supercards/usa/misc/roh/final.html",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2016",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_%282016%29"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Cheeseburger & Will Ferrara",
+      "SHO & YOH"
+     ],
+     "winner": 1,
+     "session": "pre"
+    },
+    {
+     "sides": [
+      "Alex Shelley & Chris Sabin & Donovan Dijak",
+      "Caprice Coleman & Kenny King & Rhett Titus"
+     ],
+     "winner": 2,
+     "type": "Six-man tag",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Jushin Thunder Liger",
+      "Silas Young"
+     ],
+     "winner": 2,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Colt Cabana",
+      "Dalton Castle"
+     ],
+     "winner": 2,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Cody Rhodes",
+      "Jay Lethal"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "KUSHIDA & Lio Rush & Jay White",
+      "Matt Taven & TK O'Ryan & Vinny Marseglia"
+     ],
+     "winner": 2,
+     "type": "Inaugural tournament final",
+     "finish": "Pinfall",
+     "belt": "six",
+     "champion": 0
+    },
+    {
+     "sides": [
+      "Marty Scurll",
+      "Dragon Lee",
+      "Will Ospreay"
+     ],
+     "winner": 1,
+     "type": "Three-way",
+     "finish": "Submission",
+     "belt": "tv",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Matt Jackson & Nick Jackson",
+      "Jay Briscoe & Mark Briscoe"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "belt": "tag",
+     "champion": 1,
+     "teams": [
+      "the-briscoe-brothers",
+      "the-young-bucks"
+     ]
+    },
+    {
+     "sides": [
+      "Adam Cole",
+      "Kyle O’Reilly"
+     ],
+     "winner": 2,
+     "type": "No disqualification",
+     "finish": "Submission",
+     "belt": "world",
+     "champion": 1,
+     "existing": "#/match/final-battle-2016/m-7304dv-dkwe1r-0"
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2017",
+   "title": "Final Battle 2017",
+   "date": "2017-12-15",
+   "venue": "Hammerstein Ballroom",
+   "city": "New York, NY",
+   "sources": {
+    "Pro Wrestling History": "https://www.prowrestlinghistory.com/supercards/usa/misc/roh/final.html",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2017",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_%282017%29"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Cheeseburger & Delirious",
+      "Rhett Titus & Will Ferrara"
+     ],
+     "winner": 2,
+     "session": "pre"
+    },
+    {
+     "sides": [
+      "Jonathan Gresham",
+      "Josh Woods"
+     ],
+     "winner": 1,
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Matt Taven",
+      "Will Ospreay"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Christopher Daniels & Frankie Kazarian",
+      "Hanson & Raymond Rowe"
+     ],
+     "winner": 2,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Jay Lethal",
+      "Marty Scurll"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Alex Shelley & Chris Sabin",
+      "Beretta & Chuckie T"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "belt": "tag",
+     "champion": 1,
+     "teams": [
+      "motor-city-machine-guns"
+     ]
+    },
+    {
+     "sides": [
+      "Kenny King",
+      "Punishment Martinez",
+      "Shane Taylor",
+      "Silas Young"
+     ],
+     "winner": 4,
+     "type": "Four-way elimination",
+     "finish": "Pinfall",
+     "belt": "tv",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Bully Ray & Tommy Dreamer",
+      "Jay Briscoe & Mark Briscoe"
+     ],
+     "winner": 2,
+     "type": "New York street fight",
+     "finish": "Pinfall",
+     "teams": [
+      "the-briscoe-brothers"
+     ]
+    },
+    {
+     "sides": [
+      "Adam Page & Matt Jackson & Nick Jackson",
+      "Dragon Lee & Flip Gordon & Titán"
+     ],
+     "winner": 1,
+     "type": "Six-man tag",
+     "finish": "Pinfall",
+     "belt": "six",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Cody Rhodes",
+      "Dalton Castle"
+     ],
+     "winner": 2,
+     "finish": "Pinfall",
+     "belt": "world",
+     "champion": 1
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2018",
+   "title": "Final Battle 2018",
+   "date": "2018-12-14",
+   "venue": "Hammerstein Ballroom",
+   "city": "New York, NY",
+   "sources": {
+    "Cagematch card": "https://www.cagematch.net/?id=1&nr=205200",
+    "Pro Wrestling History": "https://www.prowrestlinghistory.com/supercards/usa/misc/roh/final.html",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2018",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_%282018%29"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Beretta & Chuckie T",
+      "Brian Milonas & Beer City Bruiser",
+      "TK O'Ryan & Vinny Marseglia"
+     ],
+     "winner": 1,
+     "type": "Three-way tag",
+     "session": "dark"
+    },
+    {
+     "sides": [
+      "Eli Isom",
+      "Kenny King"
+     ],
+     "winner": 2
+    },
+    {
+     "sides": [
+      "Jeff Cobb",
+      "Adam Page"
+     ],
+     "winner": 1,
+     "belt": "tv",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Sumie Sakai",
+      "Karen Q",
+      "Kelly Klein",
+      "Madison Rayne"
+     ],
+     "winner": 3,
+     "type": "Four Corner Survival",
+     "belt": "woh",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Jonathan Gresham",
+      "Zack Sabre Jr."
+     ],
+     "winner": 2
+    },
+    {
+     "sides": [
+      "Dalton Castle",
+      "Matt Taven"
+     ],
+     "winner": 2
+    },
+    {
+     "sides": [
+      "Christopher Daniels",
+      "Marty Scurll"
+     ],
+     "winner": 2,
+     "type": "ROH World title opportunity",
+     "finish": "Submission"
+    },
+    {
+     "sides": [
+      "Bully Ray",
+      "Flip Gordon"
+     ],
+     "winner": 2,
+     "type": "I Quit"
+    },
+    {
+     "sides": [
+      "Jay Lethal",
+      "Cody Rhodes"
+     ],
+     "winner": 1,
+     "finish": "Submission",
+     "belt": "world",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Frankie Kazarian & Scorpio Sky",
+      "Jay Briscoe & Mark Briscoe",
+      "Matt Jackson & Nick Jackson"
+     ],
+     "winner": 2,
+     "type": "Ladder War IX",
+     "finish": "Belt retrieval",
+     "belt": "tag",
+     "champion": 1,
+     "teams": [
+      "the-briscoe-brothers",
+      "the-young-bucks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2019",
+   "title": "Final Battle 2019",
+   "date": "2019-12-13",
+   "venue": "UMBC Event Center",
+   "city": "Baltimore, MD",
+   "sources": {
+    "Pro Wrestling History": "https://www.prowrestlinghistory.com/supercards/usa/misc/roh/final.html",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2019",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_%282019%29"
+   },
+   "rows": []
+  },
+  {
+   "id": "final-battle-2020",
+   "title": "Final Battle 2020",
+   "date": "2020-12-10",
+   "venue": "UMBC Event Center",
+   "city": "Baltimore, MD",
+   "sources": {
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2020",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_%282020%29"
+   },
+   "rows": [],
+   "aired": "2020-12-18",
+   "note": "Recorded on December 10 and broadcast on December 18. The result archive uses the broadcast date."
+  },
+  {
+   "id": "final-battle-2021",
+   "title": "Final Battle 2021",
+   "date": "2021-12-11",
+   "venue": "Chesapeake Employers Insurance Arena",
+   "city": "Baltimore, MD",
+   "sources": {
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2021",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_%282021%29"
+   },
+   "rows": []
+  },
+  {
+   "id": "final-battle-2022",
+   "title": "Final Battle 2022",
+   "date": "2022-12-10",
+   "venue": "College Park Center",
+   "city": "Arlington, TX",
+   "sources": {
+    "ROH recap": "https://www.ringofhonor.com/post/tony-khan-announces-relaunch-of-ring-of-honor-s-honorclub-platform",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2022",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_%282022%29"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Jeff Cobb",
+      "Máscara Dorada"
+     ],
+     "winner": 1,
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Angelo Parker & Matt Menard",
+      "Cheeseburger & Eli Isom"
+     ],
+     "winner": 1,
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Trish Adora",
+      "Willow Nightingale"
+     ],
+     "winner": 2,
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Matt Taven & Mike Bennett",
+      "Dante Martin & Darius Martin"
+     ],
+     "winner": 2,
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Blake Christian & AR Fox",
+      "Rush & Dralístico"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Mercedes Martinez",
+      "Athena"
+     ],
+     "winner": 2,
+     "finish": "Pinfall",
+     "belt": "rw",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Keith Lee & Swerve Strickland",
+      "Shane Taylor & JD Griffey"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Dalton Castle & Brandon Tate & Brent Tate",
+      "Brian Cage & Bishop Kaun & Toa Liona"
+     ],
+     "winner": 2,
+     "type": "Six-man tag",
+     "finish": "Pinfall",
+     "belt": "six",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Daniel Garcia",
+      "Wheeler Yuta"
+     ],
+     "winner": 2,
+     "type": "Pure rules",
+     "finish": "Referee stoppage",
+     "belt": "pure",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Jay Briscoe & Mark Briscoe",
+      "Cash Wheeler & Dax Harwood"
+     ],
+     "winner": 1,
+     "type": "Double dog collar",
+     "finish": "Referee stoppage",
+     "belt": "tag",
+     "champion": 2,
+     "existing": "#/match/final-battle-2022/m-l3d7xk-1fg3b8s-0",
+     "teams": [
+      "ftr",
+      "the-briscoe-brothers"
+     ]
+    },
+    {
+     "sides": [
+      "Samoa Joe",
+      "Juice Robinson"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "belt": "tv",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Claudio Castagnoli",
+      "Chris Jericho"
+     ],
+     "winner": 1,
+     "finish": "Submission",
+     "belt": "world",
+     "champion": 2,
+     "existing": "#/match/final-battle-2022/m-1bp0z1q-18nl8mm-0"
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2023",
+   "title": "Final Battle 2023",
+   "date": "2023-12-15",
+   "venue": "Curtis Culwell Center",
+   "city": "Garland, TX",
+   "sources": {
+    "ROH results": "https://www.ringofhonor.com/post/final-battle-2023-results",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2023",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_%282023%29"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Jazmin Allure",
+      "Taya Valkyrie"
+     ],
+     "winner": 2,
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Ross Von Erich & Marshall Von Erich",
+      "Turbo Floyd & Truth Magnum"
+     ],
+     "winner": 1,
+     "session": "pre",
+     "finish": "Submission"
+    },
+    {
+     "sides": [
+      "Bryan Keith",
+      "Jack Cartwheel"
+     ],
+     "winner": 1,
+     "type": "Survival of the Fittest qualifier",
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Blake Christian",
+      "Daniel Garcia"
+     ],
+     "winner": 2,
+     "session": "pre",
+     "finish": "Submission"
+    },
+    {
+     "sides": [
+      "El Hijo del Vikingo",
+      "Black Taurus"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "belt": "aaa",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Bishop Kaun & Toa Liona & Brian Cage",
+      "Kosei Fujita & Bad Dude Tito & Shane Haste"
+     ],
+     "winner": 1,
+     "type": "Six-man tag",
+     "finish": "Pinfall",
+     "belt": "six",
+     "champion": 1,
+     "teams": [
+      "tmdk"
+     ]
+    },
+    {
+     "sides": [
+      "Ethan Page",
+      "Tony Nese"
+     ],
+     "winner": 1,
+     "type": "I Quit",
+     "finish": "Verbal submission"
+    },
+    {
+     "sides": [
+      "Nyla Rose",
+      "VertVixen"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Bryan Keith",
+      "Dalton Castle",
+      "Komander",
+      "Kyle Fletcher",
+      "Lee Johnson",
+      "Lee Moriarty"
+     ],
+     "winner": 4,
+     "type": "Survival of the Fittest • Elimination",
+     "finish": "Elimination",
+     "belt": "tv",
+     "champion": 0,
+     "existing": "#/match/final-battle-2023/m-rnhe16-1fw28vu-0",
+     "title": "Survival of the Fittest • ROH World Television Championship"
+    },
+    {
+     "sides": [
+      "Wheeler Yuta",
+      "Tom Lawlor"
+     ],
+     "winner": 1,
+     "type": "Pure rules",
+     "finish": "Pinfall",
+     "belt": "pure",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Keith Lee",
+      "Shane Taylor"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Cash Wheeler & Dax Harwood & Mark Briscoe",
+      "Bryan Danielson & Jon Moxley & Claudio Castagnoli"
+     ],
+     "winner": 1,
+     "type": "Jay Briscoe Memorial • Fight Without Honor",
+     "finish": "Pinfall",
+     "teams": [
+      "blackpool-combat-club"
+     ]
+    },
+    {
+     "sides": [
+      "Anthony Henry",
+      "Eddie Kingston"
+     ],
+     "winner": 2,
+     "type": "Proving Ground",
+     "finish": "Submission"
+    },
+    {
+     "sides": [
+      "Athena",
+      "Billie Starkz"
+     ],
+     "winner": 1,
+     "finish": "Submission",
+     "belt": "rw",
+     "champion": 1,
+     "existing": "#/match/final-battle-2023/m-11fg8bc-1n2ves4-0"
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2024",
+   "title": "Final Battle 2024",
+   "date": "2024-12-20",
+   "venue": "Hammerstein Ballroom",
+   "city": "New York, NY",
+   "sources": {
+    "ROH results": "https://www.ringofhonor.com/post/roh-final-battle-2024-results",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2024",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_%282024%29"
+   },
+   "rows": []
+  },
+  {
+   "id": "final-battle-2025",
+   "title": "Final Battle 2025",
+   "date": "2025-12-05",
+   "venue": "Greater Columbus Convention Center",
+   "city": "Columbus, OH",
+   "sources": {
+    "ROH results": "https://www.ringofhonor.com/post/roh-final-battle-results-dec-5-2025",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2025",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_%282025%29"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Tony Nese & Ariya Daivari",
+      "Turbo Floyd & Truth Magnum"
+     ],
+     "winner": 2,
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Leila Grey",
+      "Zayda Steel"
+     ],
+     "winner": 1,
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Ace Austin",
+      "Lee Johnson"
+     ],
+     "winner": 1,
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "James Drake & Zack Gibson",
+      "Wheeler Yuta & Daniel Garcia"
+     ],
+     "winner": 2,
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Billie Starkz",
+      "Deonna Purrazzo"
+     ],
+     "winner": 2,
+     "type": "Pure rules • Inaugural final",
+     "finish": "Submission",
+     "belt": "wp",
+     "champion": 0
+    },
+    {
+     "sides": [
+      "Lee Moriarty",
+      "Nigel McGuinness"
+     ],
+     "winner": 1,
+     "type": "30-minute Iron Man",
+     "finish": "5–4 in sudden death"
+    },
+    {
+     "sides": [
+      "Mercedes Moné",
+      "Red Velvet"
+     ],
+     "winner": 2,
+     "finish": "Pinfall",
+     "belt": "wtv",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Adam Priest & Tommy Billington",
+      "Sammy Guevara & The Beast Mortos"
+     ],
+     "winner": 2,
+     "finish": "Pinfall",
+     "belt": "tag",
+     "champion": 0
+    },
+    {
+     "sides": [
+      "Eddie Kingston",
+      "Josh Woods"
+     ],
+     "winner": 1,
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Shane Taylor & Shawn Dean & Carlie Bravo",
+      "Scorpio Sky & Dante Martin & Darius Martin"
+     ],
+     "winner": 1,
+     "type": "Six-man tag",
+     "finish": "Pinfall",
+     "belt": "six",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Ricochet",
+      "Dalton Castle"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "belt": "national",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Bandido",
+      "Blake Christian",
+      "Hechicero",
+      "Komander",
+      "Sammy Guevara",
+      "The Beast Mortos"
+     ],
+     "winner": 1,
+     "type": "Survival of the Fittest • Elimination",
+     "finish": "Elimination",
+     "belt": "world",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Athena",
+      "Persephone"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "belt": "rw",
+     "champion": 1,
+     "existing": "#/match/final-battle-2025/m-1ti4c8v-77khor-0"
+    }
+   ]
+  },
+  {
+   "id": "final-battle-2026",
+   "title": "Final Battle 2026",
+   "date": "2026-12-04",
+   "venue": "Boeing Center at Tech Port",
+   "city": "San Antonio, TX",
+   "sources": {
+    "BodySlam results": "https://bodyslam.net/roh-final-battle-2026-results-san-antonio-texas-december-4th-2026/",
+    "WrestleView report": "https://www.wrestleview.com/misc-news/399166-roh-final-battle-12-4-26-quick-results-new-champions-former-tna-champion-debuts-a-pregnancy-announced/",
+    "SmackDown Hotel": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2026",
+    "Event reference": "https://en.wikipedia.org/wiki/Final_Battle_%282026%29"
+   },
+   "rows": [
+    {
+     "sides": [
+      "Thunder Rosa & Skadi",
+      "Olympia & Candela"
+     ],
+     "winner": 1,
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Shane Taylor & Shawn Dean & Carlie Bravo",
+      "Jak Calloway & Oli Summers & T.Y. Shane"
+     ],
+     "winner": 1,
+     "type": "Six-man tag",
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Bishop Kaun",
+      "Soleil"
+     ],
+     "winner": 1,
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Mansoor",
+      "Preston Vance"
+     ],
+     "winner": 2,
+     "session": "pre",
+     "finish": "Submission"
+    },
+    {
+     "sides": [
+      "Evil Uno & Alex Reynolds & John Silver",
+      "Ari Daivari & Beef & Tony Nese"
+     ],
+     "winner": 1,
+     "type": "Six-man tag",
+     "session": "pre",
+     "finish": "Pinfall"
+    },
+    {
+     "sides": [
+      "Action Andretti",
+      "Adam Priest",
+      "El Phantasmo"
+     ],
+     "winner": 2,
+     "type": "Three-way",
+     "finish": "Pinfall",
+     "belt": "tv",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Deonna Purrazzo",
+      "Emi Sakura"
+     ],
+     "winner": 1,
+     "type": "Pure rules",
+     "finish": "Pinfall",
+     "belt": "wp",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Lee Moriarty",
+      "Wheeler Yuta"
+     ],
+     "winner": 1,
+     "type": "Pure rules",
+     "finish": "Submission",
+     "belt": "pure",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Thekla & Julia Hart & Skye Blue",
+      "Marina Shafir & AZM & Miyu Amasaki"
+     ],
+     "winner": 1,
+     "type": "Six-woman tag",
+     "finish": "Pinfall",
+     "note": "Reports differ on whether the Artist of Stardom titles were at stake. The six-woman match is listed without a title decision."
+    },
+    {
+     "sides": [
+      "Mina Shirakawa",
+      "Zayda Steel"
+     ],
+     "winner": 1,
+     "type": "Tournament final",
+     "finish": "Pinfall",
+     "belt": "wtv",
+     "champion": 0
+    },
+    {
+     "sides": [
+      "Jay Lethal & Blake Christian & Lee Johnson",
+      "Dezmond Xavier & Myron Reed & Zachary Wentz"
+     ],
+     "winner": 1,
+     "type": "Six-man tag",
+     "finish": "Pinfall",
+     "belt": "six",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Místico & Máscara Dorada",
+      "Brian Cage & El Clon"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "belt": "tag",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Athena",
+      "Hyan"
+     ],
+     "winner": 1,
+     "finish": "Pinfall",
+     "belt": "rw",
+     "champion": 1
+    },
+    {
+     "sides": [
+      "Bandido",
+      "Hechicero",
+      "Marcus Mathers",
+      "Mark Davis",
+      "Matt Sydal",
+      "The Beast Mortos"
+     ],
+     "winner": 4,
+     "type": "Survival of the Fittest • Elimination",
+     "finish": "Elimination",
+     "belt": "world",
+     "champion": 1
+    }
+   ],
+   "note": "Reports differ on whether the Artist of Stardom titles were at stake. The six-woman match is listed without a title decision."
+  }
+ ]
+}

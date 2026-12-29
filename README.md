@@ -26,7 +26,7 @@ python event_cards.py
 python verify_release.py
 ```
 
-The compiler combines the read-only foundation with the reviewed event and archive records. The verifier checks file hashes, database integrity, row counts and match routes against [the release manifest](release_manifest.json). The generated `event_catalog.sqlite` stays local.
+The compiler unpacks the compressed SQLite foundation in a temporary directory and checks its original SHA-256 digest before applying the reviewed event and archive records. The verifier checks file hashes, database integrity, row counts and match routes against [the release manifest](release_manifest.json). The generated `event_catalog.sqlite` stays local.
 
 To test a running viewer, run `python smoke_test.py http://127.0.0.1:10000` in another terminal. The script prompts for the password if needed.
 
